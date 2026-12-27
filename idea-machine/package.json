@@ -1,0 +1,11 @@
+{
+  "name": "idea-machine",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "validate": "node scripts/validate-artifact.mjs",
+    "dev": "node --env-file-if-exists=.env dev.mjs",
+    "test": "node --test"
+  }
+}
